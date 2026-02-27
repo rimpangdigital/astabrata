@@ -1,0 +1,20 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_91FC211E_9CDA_FA49_41C4_8FE107F931A4.label = GS__5467
+panorama_9793B467_9CDA_DAC6_41DC_B838C54F4CB9.label = GS__5469
+panorama_8C8FB80D_9CDE_CA4A_41E2_5B5837B664DA.label = GS__5470
+panorama_97984CDD_9CDA_CBCA_41AD_F19297E1C390.label = GS__5472
+panorama_9319BACC_9CD9_CFCA_41D1_506C880272A0.label = GS__5474
+panorama_97989541_9CDA_3A3A_41E2_C0AFDF363868.label = GS__5476
+panorama_9798CD12_9CDA_4A5E_41E3_019F42E7F70C.label = GS__5477
+panorama_979884B0_9CDA_5A59_41E1_CE60B6534516.label = GS__5478
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Cosmic ruwatan Asthabrata
